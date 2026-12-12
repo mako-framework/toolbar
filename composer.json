@@ -24,7 +24,7 @@
         }
     },
     "require": {
-        "php": ">=8.5.0",
+        "php": ">=8.6.0",
         "mako/framework": "^13.0.0@dev",
         "doctrine/sql-formatter": "^1.5",
         "symfony/var-dumper": "^8.0"

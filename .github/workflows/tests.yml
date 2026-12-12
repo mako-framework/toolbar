@@ -15,7 +15,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - php-version: "8.5"
+          - php-version: "8.6"
             experimental: true
             #composer-options: "--ignore-platform-reqs"
 
